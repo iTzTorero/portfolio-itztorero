@@ -1,5 +1,104 @@
 [
   {
+    "slug": "nucleo-asl",
+    "name": {
+      "en": "Núcleo ASL — In-house ERP for agro-export",
+      "es": "Núcleo ASL — ERP propio para agroexportación"
+    },
+    "summary": {
+      "en": "In-house ERP for ASL Produce, an agro-export company in Sinaloa, Mexico. It replaced third-party systems and spreadsheets across packing, export shipping, payroll, trucking and banking. I lead it technically: from zero to production in 5 months, now processing 1.27M+ transactions for an operation of 4,600+ employees, with 1,900+ workers clocking in on 32 Android terminals and every box traced from the field to the export shipment.",
+      "es": "ERP propio de ASL Produce, empresa agroexportadora en Sinaloa, México. Reemplazó sistemas de terceros y hojas de cálculo en empaque, embarques de exportación, nómina, transporte y bancos. Soy su líder técnico: de cero a producción en 5 meses, hoy procesa 1.27M+ transacciones para una operación de 4,600+ empleados, con 1,900+ trabajadores checando en 32 terminales Android y cada caja trazada desde el campo hasta el embarque de exportación."
+    },
+    "metaDescription": {
+      "en": "In-house agro-export ERP: zero to production in 5 months, 1.27M+ transactions, 4,600+ employees, 32 Android terminals and box-level traceability.",
+      "es": "ERP agroexportador propio: de cero a producción en 5 meses, 1.27M+ transacciones, 4,600+ empleados, 32 terminales Android y trazabilidad por caja."
+    },
+    "status": {
+      "en": "In production",
+      "es": "En producción"
+    },
+    "categories": [
+      "custom",
+      "data",
+      "mobile",
+      "ai"
+    ],
+    "ownership": "employer",
+    "role": {
+      "en": "Senior Software Engineer — Tech Lead",
+      "es": "Senior Software Engineer — Líder técnico"
+    },
+    "confidentiality": {
+      "en": "Proprietary",
+      "es": "Propietario"
+    },
+    "disclaimer": {
+      "en": "Professional work as an employee of ASL Produce. The code and business data are private; figures are aggregate production metrics and the description covers engineering decisions only.",
+      "es": "Trabajo profesional como empleado de ASL Produce. El código y los datos de negocio son privados; las cifras son métricas agregadas de producción y la descripción cubre solo decisiones de ingeniería."
+    },
+    "stack": [
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Android (offline-first)",
+      "Facial recognition",
+      "CFDI 4.0",
+      "Zebra printers",
+      "Docker",
+      "DigitalOcean",
+      "GitHub Actions",
+      "Claude Code"
+    ],
+    "tags": [
+      "ERP",
+      "Agritech",
+      "Payroll",
+      "Traceability",
+      "Offline-first",
+      "AI-assisted engineering"
+    ],
+    "impact": {
+      "en": [
+        "Replaced third-party systems and spreadsheets across packing, export shipping, payroll, trucking and banking with one system the company owns.",
+        "1.27M+ transactions (~41K/day, 95K peak) with zero-downtime releases, so ~20 shop-floor terminals never stop during a season.",
+        "1,900+ workers clock in on 32 offline-first Android terminals, 72% via facial recognition (48K check-ins); 96K piece-rate tasks are captured at the source and feed payroll for 1,600+ field workers.",
+        "Box-by-box traceability: 72K boxes from 200+ field trips into 1,500+ pallets; 47 export shipments loaded by scan, with 62 manifests and 61 CFDI invoices stamped.",
+        "Customer shipments API serving 53K calls; 4,100+ label jobs to Zebra printers at 99% delivery."
+      ],
+      "es": [
+        "Reemplazó sistemas de terceros y hojas de cálculo en empaque, embarques de exportación, nómina, transporte y bancos con un solo sistema propiedad de la empresa.",
+        "1.27M+ transacciones (~41K/día, pico de 95K) con despliegues sin interrupción, para que ~20 terminales de planta nunca se detengan en temporada.",
+        "1,900+ trabajadores checan en 32 terminales Android offline-first, 72% con reconocimiento facial (48K registros); 96K tareas a destajo se capturan en origen y alimentan la nómina de 1,600+ jornaleros.",
+        "Trazabilidad caja por caja: 72K cajas de 200+ viajes de campo a 1,500+ pallets; 47 embarques de exportación cargados por escaneo, con 62 manifiestos y 61 facturas CFDI timbradas.",
+        "API de embarques para clientes con 53K llamadas atendidas; 4,100+ impresiones de etiquetas en impresoras Zebra con 99% de entrega."
+      ]
+    },
+    "highlights": {
+      "en": [
+        "Technical lead from day one: architecture, data model, release process and code review for 100+ modules.",
+        "Designed an AI-agent engineering workflow: parallel Claude Code sessions governed by hooks, CI and architecture checks, with review before every merge — ~1,000 PRs and 4,000+ commits in 5 months.",
+        "Zero-downtime database changes: backward-compatible migrations and concurrent indexes across ~700 versioned migrations."
+      ],
+      "es": [
+        "Líder técnico desde el primer día: arquitectura, modelo de datos, proceso de liberación y revisión de código de 100+ módulos.",
+        "Diseñé un flujo de ingeniería con agentes de IA: sesiones paralelas de Claude Code gobernadas por hooks, CI y chequeos de arquitectura, con revisión antes de cada merge — ~1,000 PRs y 4,000+ commits en 5 meses.",
+        "Cambios de base de datos sin interrupción: migraciones retrocompatibles e índices concurrentes en ~700 migraciones versionadas."
+      ]
+    },
+    "architecture": {
+      "en": [
+        "Backend services in TypeScript/Node.js over managed PostgreSQL on DigitalOcean, deployed as containers.",
+        "Offline-first Android terminals for attendance and piece-rate capture that sync when the network returns.",
+        "Required CI for production with 877 test files, plus per-deploy monitoring, observability and alerting."
+      ],
+      "es": [
+        "Servicios backend en TypeScript/Node.js sobre PostgreSQL administrado en DigitalOcean, desplegados como contenedores.",
+        "Terminales Android offline-first para asistencia y captura a destajo que sincronizan al volver la red.",
+        "CI obligatorio para producción con 877 archivos de pruebas, más monitoreo por despliegue, observabilidad y alertas."
+      ]
+    }
+  },
+  {
     "slug": "agendabot-pro",
     "name": {
       "en": "AgendaBot Pro",
@@ -54,6 +153,7 @@
     "impact": {
       "en": [
         "Patients book, reschedule, and cancel 24/7 entirely inside WhatsApp — no app install — cutting the reception/phone load for clinics and independent professionals.",
+        "The business can connect the WhatsApp number it already uses, instead of asking its patients to learn a new one — the single biggest reason this kind of product gets abandoned during onboarding.",
         "AI agent built on GPT function calling where the model NEVER writes to the database: it only invokes server-defined tools, keeping every booking correct, auditable, and safe.",
         "Deterministic confirmation layer outside the LLM: 1-hour reminders bind appointment IDs so a reply or button tap confirms the exact appointment — eliminating false 'confirmed' states.",
         "Usage-based monetization with Stripe metered billing, charging only for completed appointments per subscription cycle.",
@@ -62,6 +162,7 @@
       ],
       "es": [
         "Los pacientes agendan, reagendan y cancelan 24/7 completamente dentro de WhatsApp —sin instalar apps— reduciendo la carga de recepción/teléfono para clínicas y profesionales independientes.",
+        "El negocio puede conectar el número de WhatsApp que ya usa, en vez de pedirle a sus pacientes que se aprendan uno nuevo — la razón más común por la que este tipo de producto se abandona durante el alta.",
         "Agente de IA sobre GPT con function calling donde el modelo NUNCA escribe en la base de datos: solo invoca tools definidas en el backend, manteniendo cada cita correcta, auditable y segura.",
         "Capa de confirmación determinista fuera del LLM: los recordatorios de 1 hora amarran los IDs de cita, así una respuesta o un botón confirman la cita exacta — eliminando los 'confirmado' falsos.",
         "Monetización por uso con cobro medido de Stripe, facturando solo las citas completadas por ciclo de suscripción.",
@@ -78,7 +179,8 @@
         "Automated WhatsApp template sync to Meta via the Graph API with non-destructive edits (avoiding Meta's name-deletion cooldown).",
         "Multi-tenant auth via Firebase custom claims + tenant middleware scoping every query; feature flags updated only from Stripe webhooks.",
         "Scheduled jobs for reminders inside Meta's free 24h window, no-show detection, and daily reports.",
-        "Super-admin panel with per-organization cost/margin analytics and live conversation monitoring; CI/CD via GitHub Actions with a test gate that blocks deploys."
+        "Super-admin panel with per-organization cost/margin analytics and live conversation monitoring; CI/CD via GitHub Actions with a test gate that blocks deploys.",
+        "A waitlist offers freed slots for 30 minutes and schedule compression proposes tighter times, but neither ever moves a patient without an explicit yes over WhatsApp: the tap creates the change, not the algorithm."
       ],
       "es": [
         "Diseñé un agente de IA sobre GPT con function calling: el modelo solo llama tools tipadas, ejecutadas en el servidor contra Firestore — el LLM nunca toca la base de datos.",
@@ -88,7 +190,8 @@
         "Automaticé el sync de plantillas de WhatsApp a Meta vía Graph API con ediciones no destructivas (evitando el cooldown de eliminación de nombres de Meta).",
         "Auth multi-tenant con custom claims de Firebase + middleware de tenant que acota cada query; feature flags actualizados solo desde webhooks de Stripe.",
         "Jobs programados para recordatorios dentro de la ventana gratuita de 24h de Meta, detección de no-shows y reportes diarios.",
-        "Panel de super-admin con analítica de costo/margen por organización y monitoreo de conversaciones en vivo; CI/CD con GitHub Actions y un gate de tests que bloquea el deploy."
+        "Panel de super-admin con analítica de costo/margen por organización y monitoreo de conversaciones en vivo; CI/CD con GitHub Actions y un gate de tests que bloquea el deploy.",
+        "La lista de espera ofrece los huecos liberados durante 30 minutos y la compresión de agenda propone horarios más juntos, pero ninguna mueve jamás a un paciente sin un sí explícito por WhatsApp: el cambio lo hace el toque, no el algoritmo."
       ]
     },
     "architecture": {
@@ -173,12 +276,14 @@
     "impact": {
       "en": [
         "Front-desk check-in answers on the spot whether a member is current — and every lapsed member who walks in gets flagged on the collections list with their phone number, which is where the gym recovers unpaid monthly fees.",
+        "Annual plan with two months free, with the member receipt and the renewal notice sent by email — the gym stops chasing renewals by memory.",
         "Membership status is always derived from the expiry date, never stored: no cron job flipping flags, no data lying at midnight.",
         "Optional online billing via Stripe Connect direct charges: payments land in the gym's own Stripe account under the gym's name — the platform never touches the funds.",
         "Offline-first PWA: the member roster stays readable at the front desk even when the internet drops."
       ],
       "es": [
         "El check-in del mostrador dice en el momento si el socio está al corriente — y cada vencido que intenta entrar queda apuntado en la lista de cobranza con su teléfono, que es de donde el gimnasio recupera mensualidades.",
+        "Plan anual con dos meses gratis, con recibo al socio y aviso de renovación por correo — el gimnasio deja de perseguir renovaciones de memoria.",
         "El estatus de la membresía siempre se deriva de la fecha de vencimiento, nunca se guarda: no hay cron volteando banderas ni datos que mientan a medianoche.",
         "Cobro en línea opcional con cargos directos de Stripe Connect: el pago cae en la cuenta de Stripe del propio gimnasio, a su nombre — la plataforma jamás toca los fondos.",
         "PWA offline-first: el padrón se sigue consultando en el mostrador aunque se caiga el internet."
@@ -189,13 +294,17 @@
         "Fully civil date model (YYYY-MM-DD strings) with a lint rule banning `new Date()` outside a single helper — in an expirations business, one timezone slip turns away a paying member at the door.",
         "Monthly renewals anchored to the original date with end-of-month clamping, verified by mutation testing: 12 on-time renewals add up to exactly one calendar year.",
         "Atomic renew-and-charge transactions keyed by idempotency: a double tap on 'Renew' cannot duplicate the income record or the membership.",
-        "Full technical SEO: public routes prerendered to real HTML at build time, per-page metas, JSON-LD and sitemap."
+        "Full technical SEO: public routes prerendered to real HTML at build time, per-page metas, JSON-LD and sitemap.",
+        "The collections list hands over a WhatsApp message already written for each lapsed member, so recovering one is a tap instead of a task.",
+        "A daily sweep enforces the 90-day clause in the Terms: it warns twice before closing an inactive account, so the promise in the legal text is code and not a paragraph."
       ],
       "es": [
         "Modelo de fechas 100% civil (strings YYYY-MM-DD) con regla de lint que prohíbe `new Date()` fuera de un único helper — en un negocio de vencimientos, un desfase de zona horaria deja afuera a un socio que sí pagó.",
         "Renovaciones mensuales ancladas a la fecha original con clamp de fin de mes, verificado por mutación: 12 renovaciones puntuales suman exactamente un año de calendario.",
         "Renovación y cobro en una transacción atómica con clave de idempotencia: el doble tap en 'Renovar' no puede duplicar ni el ingreso ni la membresía.",
-        "SEO técnico completo: rutas públicas prerenderizadas a HTML real en el build, metas por página, JSON-LD y sitemap."
+        "SEO técnico completo: rutas públicas prerenderizadas a HTML real en el build, metas por página, JSON-LD y sitemap.",
+        "La lista de cobranza entrega el mensaje de WhatsApp ya escrito para cada vencido, así recuperar a uno es un toque y no una tarea.",
+        "Un barrido diario cumple la cláusula de 90 días de los Términos: avisa dos veces antes de cerrar una cuenta inactiva, así lo que promete el texto legal es código y no un párrafo."
       ]
     },
     "architecture": {
@@ -282,6 +391,7 @@
       "en": [
         "League organizers run an entire season from one platform — standings, stats, schedules (jornadas), tournaments, and billing — replacing spreadsheets and manual scorekeeping.",
         "Fans follow their league in real time from any phone with no app install: live standings, batting/pitching leaders, season stats, and full game box scores.",
+        "Push notifications reach the organizer's phone when a team registers, when its payment clears or when a new league applies — the moments where a slow reply costs a signup.",
         "Live pitch-by-pitch capture turns a phone into a professional scoring console that produces official box scores and season stats automatically, with no manual tallying.",
         "Offline-first capture keeps scoring working at remote fields with no signal and syncs automatically when the connection returns — zero lost games.",
         "Recurring revenue per league via Stripe subscription billing, account statements, and a self-service customer portal.",
@@ -290,6 +400,7 @@
       "es": [
         "Los organizadores administran una temporada completa desde una sola plataforma — posiciones, estadísticas, jornadas, torneos y facturación — reemplazando hojas de cálculo y anotación manual.",
         "Los aficionados siguen su liga en tiempo real desde cualquier teléfono sin instalar apps: posiciones en vivo, líderes de bateo/pitcheo, estadísticas de temporada y box scores completos.",
+        "Las notificaciones push llegan al teléfono del organizador cuando se inscribe un equipo, cuando se confirma su pago o cuando entra una solicitud de liga — los momentos donde tardar en contestar cuesta una inscripción.",
         "La captura pitcheo por pitcheo en vivo convierte un teléfono en una consola de anotación profesional que genera box scores oficiales y estadísticas de temporada automáticamente, sin conteo manual.",
         "La captura offline-first sigue funcionando en campos remotos sin señal y sincroniza automáticamente al recuperar la conexión — cero juegos perdidos.",
         "Ingreso recurrente por liga vía suscripciones de Stripe, estados de cuenta y portal de cliente autogestionado.",
@@ -306,7 +417,8 @@
         "Built a multi-tenant hosting setup — a dedicated branded public site per league alongside the admin app — on Firebase Hosting targets.",
         "Created a historical-stats layer that merges official leader exports with computed data via fuzzy (Jaccard) name matching for legacy leagues.",
         "Offered a second, faster inning-by-inning box-score capture path for organizers who don't need full pitch-level detail.",
-        "Set up CI/CD with GitHub Actions: automated production deploys on push to main via a dedicated service account."
+        "Set up CI/CD with GitHub Actions: automated production deploys on push to main via a dedicated service account.",
+        "One brand mark generated from a single vector feeds icons, emails and social images, so a brand change updates every file at once instead of leaving four versions to drift apart."
       ],
       "es": [
         "Construí una máquina de estados pitcheo por pitcheo completa (~1,500 líneas) que controla cuenta, bases, corredores, outs, transiciones de entrada y sustituciones — generando líneas de bateo/pitcheo en vivo en tiempo real.",
@@ -317,7 +429,8 @@
         "Construí un esquema de hosting multi-tenant — un sitio público con marca dedicado por liga junto a la app de administración — sobre targets de Firebase Hosting.",
         "Creé una capa de estadísticas históricas que combina exportaciones oficiales de líderes con datos calculados mediante coincidencia difusa de nombres (Jaccard) para ligas heredadas.",
         "Ofrecí una segunda ruta de captura más rápida por box score entrada por entrada para organizadores que no necesitan detalle pitcheo por pitcheo.",
-        "Configuré CI/CD con GitHub Actions: deploys automáticos a producción en cada push a main vía una cuenta de servicio dedicada."
+        "Configuré CI/CD con GitHub Actions: deploys automáticos a producción en cada push a main vía una cuenta de servicio dedicada.",
+        "Una sola marca generada desde un único vector alimenta íconos, correos e imágenes para redes, así un cambio de marca actualiza todos los archivos juntos en vez de dejar cuatro versiones desincronizándose."
       ]
     },
     "architecture": {
@@ -414,7 +527,8 @@
         "PWA with Workbox service worker — installable on iOS and Android with no app store dependency.",
         "SMS MFA (Firebase multi-factor auth) enforced at login, with per-user enrollment and bonus token incentive.",
         "Encrypted question bank using pre-build AES scripts to protect proprietary exam content.",
-        "Admin dashboard with broadcast messaging, per-user read tracking, token management, and PWA adoption metrics."
+        "Admin dashboard with broadcast messaging, per-user read tracking, token management, and PWA adoption metrics.",
+        "Audited the question banks against the source regulations and applied 29 of 37 documented corrections — 134 edits across six English banks and their six Spanish twins. In exam prep, a wrong answer key teaches the wrong thing."
       ],
       "es": [
         "Desarrollé y mantuve una plataforma SaaS en producción en solitario, cubriendo cada capa desde la UI hasta la infraestructura cloud.",
@@ -422,7 +536,8 @@
         "PWA con service worker Workbox — instalable en iOS y Android sin depender de ninguna tienda de apps.",
         "SMS MFA (autenticación multifactor de Firebase) aplicada en el login, con enrolamiento por usuario e incentivo de tokens.",
         "Banco de preguntas encriptado con scripts AES de pre-build para proteger el contenido propietario del examen.",
-        "Dashboard de administración con mensajería broadcast, seguimiento de lectura por usuario, gestión de tokens y métricas de adopción de PWA."
+        "Dashboard de administración con mensajería broadcast, seguimiento de lectura por usuario, gestión de tokens y métricas de adopción de PWA.",
+        "Audité los bancos de preguntas contra la normativa fuente y apliqué 29 de 37 correcciones documentadas — 134 ediciones sobre seis bancos en inglés y sus seis gemelos en español. En preparación de exámenes, una clave equivocada enseña lo equivocado."
       ]
     },
     "highlights": {
@@ -433,7 +548,9 @@
         "Transactional emails (password reset, email verification) sent via Resend with branded HTML templates.",
         "PWA install tracking per user (isPWA / hasEverUsedPWA / platform) stored in Firestore and visible in admin dashboard.",
         "Custom domain (nautitestpro.com) with Firebase Hosting, Google Search Console, sitemap, and SEO meta tags.",
-        "Firestore security rules enforce admin-only writes on sensitive subcollections."
+        "Firestore security rules enforce admin-only writes on sensitive subcollections.",
+        "Two corrections were deliberately rejected rather than applied: one would have broken a question that was already right, and another cited an option that did not exist under STCW VIII/1, so the option was rewritten instead of moving the key.",
+        "The whole visual identity is generated from a single vector — favicon, PWA icons, splash, email logo, BIMI, social images and the Stripe logo — which replaced four drifting marks and a 2.2 MB PNG that could not sit on any background."
       ],
       "es": [
         "Motor de tests con evaluaciones cronometradas, sets aleatorios, feedback por pregunta e historial de resultados.",
@@ -442,7 +559,9 @@
         "Emails transaccionales (reseteo de contraseña, verificación de correo) enviados vía Resend con plantillas HTML personalizadas.",
         "Seguimiento de instalación PWA por usuario (isPWA / hasEverUsedPWA / platform) almacenado en Firestore y visible en el dashboard.",
         "Dominio propio (nautitestpro.com) con Firebase Hosting, Google Search Console, sitemap y meta tags SEO.",
-        "Reglas de seguridad de Firestore que fuerzan escrituras solo de admin en subcolecciones sensibles."
+        "Reglas de seguridad de Firestore que fuerzan escrituras solo de admin en subcolecciones sensibles.",
+        "Dos correcciones se rechazaron a propósito en vez de aplicarse: una habría roto una pregunta que ya estaba bien, y otra citaba una opción que no existía bajo STCW VIII/1, así que se reescribió la opción en lugar de mover la clave.",
+        "Toda la identidad visual se genera desde un único vector — favicon, íconos de PWA, splash, logo de correo, BIMI, imágenes para redes y el logo en Stripe —, lo que sustituyó cuatro marcas desincronizadas y un PNG de 2.2 MB que no se podía poner sobre ningún fondo."
       ]
     },
     "architecture": {
@@ -651,12 +770,14 @@
     "impact": {
       "en": [
         "Narrowed the product to a single market, which retired the multi-currency and daily exchange-rate machinery and moved CFDI 4.0 invoicing from a post-MVP phase to a pre-launch one.",
+        "Catalog, inventory, POS, CFDI 4.0 invoicing and cash-and-finance all closed and tested; what remains before launch is SaaS billing, not the product.",
         "Invoicing ships inside the product — in Mexico a POS that cannot stamp CFDI does not compete with the established accounting suites.",
         "Self-serve billing on Stripe, against incumbents that still onboard and collect manually.",
         "Built entirely against the Firebase Emulator Suite, so the product reached a tested multi-tenant core at zero cloud spend before launch."
       ],
       "es": [
         "Acoté el producto a un solo mercado, lo que retiró la maquinaria de multimoneda y tasa de cambio diaria y adelantó la facturación CFDI 4.0 de una fase posterior al MVP a una previa al lanzamiento.",
+        "Catálogo, inventario, POS, facturación CFDI 4.0 y cajas y finanzas cerrados y probados; lo que falta para lanzar es el cobro del SaaS, no el producto.",
         "La facturación va dentro del producto — en México un POS que no timbra CFDI no compite con las suites contables establecidas.",
         "Cobro self-serve con Stripe, frente a competidores que todavía dan de alta y cobran de forma manual.",
         "Construido íntegramente contra el Firebase Emulator Suite, así que el producto llegó a un núcleo multi-tenant probado con cero gasto en la nube antes de lanzar."
@@ -671,7 +792,10 @@
         "Invitation-based onboarding with granular per-member permissions: acceptInvite requires a verified email, and any user-controlled text is escaped before it reaches email HTML.",
         "Session state never leaks between accounts — the tenant context is dropped when the uid changes and cleared on every logout.",
         "Firebase SDKs load through lazy getters rather than eager imports; the change cut the initial bundle from 654 KB to 225 KB and keeps it near 290 KB as features land.",
-        "Every phase closes with a multi-agent code review before moving on: 16 findings fixed in Phase 0, 13 in Phase 1."
+        "Every phase closes with a multi-agent code review before moving on: 16 findings fixed in Phase 0, 13 in Phase 1.",
+        "Combos price and discount as a unit but consume as a recipe: selling one combo discounts every component from stock, so the shelf never lies because of a bundle.",
+        "Subscription state is derived from dates, never from a stored field — active, grace and suspended are computed, so a failed write cannot leave a cancelled account looking paid.",
+        "Global invoice for same-day sales without RFC, which is the case that actually breaks a Mexican POS at closing time."
       ],
       "es": [
         "Retiré el soporte de Venezuela en un solo refactor: salieron el job diario de tasa BCV, el IGTF, la multimoneda USD/VES, el selector de país en el alta y la rama 'VE', y createTenant ahora siembra MXN e IVA 16% directamente.",
@@ -681,7 +805,10 @@
         "Alta por invitación con permisos granulares por miembro: acceptInvite exige correo verificado y todo texto controlado por el usuario se escapa antes de llegar al HTML del correo.",
         "El estado de sesión nunca se filtra entre cuentas — el contexto del tenant se descarta al cambiar de uid y se limpia en cada cierre de sesión.",
         "Los SDKs de Firebase se cargan por getters diferidos en vez de imports eager; el cambio bajó el bundle inicial de 654 KB a 225 KB y lo mantiene cerca de 290 KB conforme entran funcionalidades.",
-        "Cada fase cierra con una revisión de código multi-agente antes de avanzar: 16 hallazgos corregidos en la Fase 0 y 13 en la Fase 1."
+        "Cada fase cierra con una revisión de código multi-agente antes de avanzar: 16 hallazgos corregidos en la Fase 0 y 13 en la Fase 1.",
+        "Los combos cobran y descuentan como una unidad pero consumen como receta: vender un combo descuenta cada componente del inventario, así el anaquel no miente por culpa de un paquete.",
+        "El estado de la suscripción se deriva de las fechas y nunca de un campo guardado — activo, gracia y suspendido se calculan, así una escritura fallida no deja una cuenta cancelada con cara de pagada.",
+        "Factura global de las ventas del día sin RFC, que es el caso que de verdad rompe a un POS mexicano a la hora del corte."
       ]
     },
     "architecture": {
@@ -705,8 +832,8 @@
     "demo": "",
     "github": "",
     "status": {
-      "en": "In development",
-      "es": "En desarrollo"
+      "en": "In development — core closed, billing in progress",
+      "es": "En desarrollo — núcleo cerrado, billing en curso"
     },
     "categories": [
       "saas"

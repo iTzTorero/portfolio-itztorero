@@ -16,14 +16,14 @@
   },
   "home": {
     "hero": {
-      "kicker": "Software Engineer",
-      "headline": "Software Engineer — Backend, Cloud & AI on GCP | I build and operate production SaaS end-to-end",
+      "kicker": "Senior Software Engineer",
+      "headline": "Senior Software Engineer — Backend, Cloud & AI | Tech lead of an in-house ERP processing 1.27M+ transactions",
       "viewProjects": "View projects",
       "downloadCV": "Download CV"
     },
     "about": {
       "title": "About",
-      "text": "Software engineer with 3+ years shipping cloud-native systems on GCP and Firebase. Through VALC Tech, my independent practice, I design, build and operate production SaaS end-to-end: AI agents with GPT function calling, Stripe billing, Mexican CFDI 4.0 e-invoicing and offline-first PWAs, serving real businesses in Mexico. My graduate research applied machine learning to geospatial and multispectral imagery. Open to remote backend, cloud and AI roles — and to a select number of client projects."
+      "text": "Senior software engineer with 4 years shipping production systems end to end. I'm the tech lead of Núcleo ASL, the in-house ERP of an agro-export company: taken from zero to production in 5 months, it now processes 1.27M+ transactions for 4,600+ employees, with 32 Android terminals on the shop floor and zero-downtime releases. I build with AI coding agents under strict engineering rules (tests, CI, code review) to ship fast without losing quality. Through VALC Tech, my independent practice, I design, build and operate production SaaS: AI agents with GPT function calling, Stripe billing, Mexican CFDI 4.0 e-invoicing and offline-first PWAs. My graduate research applied machine learning to geospatial and multispectral imagery. Open to remote backend, cloud and AI roles."
     },
     "quick": {
       "cta": "Explore",
@@ -33,7 +33,7 @@
       },
       "experience": {
         "title": "Experience",
-        "desc": "Production backend engineering, distributed systems, and data platforms on Google Cloud."
+        "desc": "Tech lead of an in-house ERP in production, cloud backends on GCP, and my own SaaS practice."
       },
       "contact": {
         "title": "Contact",
@@ -83,7 +83,7 @@
     "kicker": "Project",
     "badges": {
       "client": "Client work — built under contract (VALC Tech)",
-      "employer": "Employer work (Monteli LLC)",
+      "employer": "Employer work",
       "productLive": "Own product — live in production",
       "productDev": "Own product — in development",
       "research": "Research platform — M.S. thesis"
@@ -108,7 +108,7 @@
   "experience": {
     "kicker": "Career",
     "title": "Experience",
-    "subtitle": "Production backend and data-platform engineering on GCP, plus applied machine learning research on geospatial data.",
+    "subtitle": "Tech lead of an in-house ERP in production, full-stack and cloud engineering, and applied machine learning research on geospatial data.",
     "more": "More",
     "less": "Less",
     "present": "Present"

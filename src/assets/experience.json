@@ -1,6 +1,58 @@
 [
   {
     "company": {
+      "en": "ASL Produce",
+      "es": "ASL Produce"
+    },
+    "title": {
+      "en": "Senior Software Engineer — Tech Lead, Núcleo ASL",
+      "es": "Senior Software Engineer — Líder técnico, Núcleo ASL"
+    },
+    "type": {
+      "en": "On-site",
+      "es": "Presencial"
+    },
+    "location": {
+      "en": "Guasave, Sinaloa",
+      "es": "Guasave, Sinaloa"
+    },
+    "start": "2026-10",
+    "end": "",
+    "summary": {
+      "en": "Technical lead for Núcleo ASL, the in-house ERP of an agro-export company that replaced third-party systems and spreadsheets across packing, export shipping, payroll, trucking and banking. Took it from zero to production in 5 months; it now processes 1.27M+ transactions for an operation of 4,600+ employees.",
+      "es": "Líder técnico de Núcleo ASL, el ERP propio de una empresa agroexportadora que reemplazó sistemas de terceros y hojas de cálculo en empaque, embarques de exportación, nómina, transporte y bancos. Lo llevé de cero a producción en 5 meses; hoy procesa 1.27M+ transacciones para una operación de 4,600+ empleados."
+    },
+    "highlights": {
+      "en": [
+        "Zero to production in 5 months: ~1,000 PRs, 4,000+ commits, ~475K lines of code, 100+ modules.",
+        "1.27M+ transactions (~41K/day, 95K peak) with zero-downtime releases: backward-compatible migrations, concurrent indexes and per-deploy monitoring so shop-floor terminals never stop.",
+        "Designed an AI-agent engineering workflow: parallel coding sessions governed by automated rules (hooks, CI, architecture checks) with review before every merge.",
+        "1,900+ workers clocking in on 32 offline-first Android terminals (72% via facial recognition); 96K piece-rate tasks captured at the source feeding payroll for 1,600+ field workers.",
+        "Box-by-box traceability: 72K boxes into 1,500+ pallets; 47 export shipments loaded by scan with 61 CFDI invoices stamped.",
+        "877 test files, ~700 versioned migrations and required CI for production; infrastructure on DigitalOcean (containers, managed Postgres, observability and alerting)."
+      ],
+      "es": [
+        "De cero a producción en 5 meses: ~1,000 PRs, 4,000+ commits, ~475K líneas de código, 100+ módulos.",
+        "1.27M+ transacciones (~41K/día, pico de 95K) con despliegues sin interrupción: migraciones retrocompatibles, índices concurrentes y monitoreo por despliegue para que las terminales de planta nunca se detengan.",
+        "Diseñé un flujo de ingeniería con agentes de IA: sesiones de desarrollo en paralelo gobernadas por reglas automáticas (hooks, CI, chequeos de arquitectura) y revisión antes de cada merge.",
+        "1,900+ trabajadores checando en 32 terminales Android offline-first (72% con reconocimiento facial); 96K tareas a destajo capturadas en origen que alimentan la nómina de 1,600+ jornaleros.",
+        "Trazabilidad caja por caja: 72K cajas en 1,500+ pallets; 47 embarques de exportación cargados por escaneo y 61 facturas CFDI timbradas.",
+        "877 archivos de pruebas, ~700 migraciones versionadas y CI obligatorio para producción; infraestructura en DigitalOcean (contenedores, Postgres administrado, observabilidad y alertas)."
+      ]
+    },
+    "tech": [
+      "TypeScript",
+      "Node.js",
+      "PostgreSQL",
+      "Android",
+      "DigitalOcean",
+      "Docker",
+      "GitHub Actions",
+      "Claude Code"
+    ]
+  },
+  {
+    "company": {
       "en": "VALC Tech (Independent practice)",
       "es": "VALC Tech (práctica independiente)"
     },
@@ -19,19 +71,21 @@
     "start": "2026-01",
     "end": "",
     "summary": {
-      "en": "Independent software practice run alongside my full-time role: custom software under contract for Agrícola Industrial JBP (produce sourcing, trip costing and cash control — in production) and self-funded SaaS products in production (AgendaBot Pro, Nauti Test Pro, Balltics). End-to-end ownership: architecture, backend, Stripe billing and operations on GCP/Firebase.",
-      "es": "Práctica independiente de software en paralelo a mi empleo de tiempo completo: software a medida bajo contrato para Agrícola Industrial JBP (acopio, costeo por viaje y control de caja — en producción) y productos SaaS propios en producción (AgendaBot Pro, Nauti Test Pro, Balltics). Responsabilidad de punta a punta: arquitectura, backend, cobros con Stripe y operación sobre GCP/Firebase."
+      "en": "Independent software practice run alongside my full-time roles: custom software under contract for Agrícola Industrial JBP (produce sourcing, trip costing and cash control — in production) and self-funded SaaS products (AgendaBot Pro, Nauti Test Pro and Balltics in production; Sociko in pre-launch and Numa in development). End-to-end ownership: architecture, backend, Stripe billing and operations on GCP/Firebase.",
+      "es": "Práctica independiente de software en paralelo a mis empleos de tiempo completo: software a medida bajo contrato para Agrícola Industrial JBP (acopio, costeo por viaje y control de caja — en producción) y productos SaaS propios (AgendaBot Pro, Nauti Test Pro y Balltics en producción; Sociko en pre-lanzamiento y Numa en desarrollo). Responsabilidad de punta a punta: arquitectura, backend, cobros con Stripe y operación sobre GCP/Firebase."
     },
     "highlights": {
       "en": [
         "AgendaBot Pro: LLM agent in production booking real appointments over WhatsApp — GPT function calling with every tool executed server-side.",
         "JBP: client system under contract, in production — per-trip costing, estimated vs real margin, advances and bank reconciliation.",
-        "Balltics: multi-tenant league platform running a real baseball league's full season."
+        "Balltics: multi-tenant league platform running a real baseball league's full season.",
+        "Numa: multi-tenant POS for Mexican SMBs with CFDI 4.0 invoicing built in — catalog, inventory, sales and finance closed and tested."
       ],
       "es": [
         "AgendaBot Pro: agente LLM en producción agendando citas reales por WhatsApp — GPT function calling con todas las tools ejecutadas en el backend.",
         "JBP: sistema para cliente bajo contrato, en producción — costeo por viaje, margen estimado vs real, anticipos y conciliación bancaria.",
-        "Balltics: plataforma multi-tenant de ligas que opera la temporada completa de una liga real de béisbol."
+        "Balltics: plataforma multi-tenant de ligas que opera la temporada completa de una liga real de béisbol.",
+        "Numa: POS multi-tenant para pymes mexicanas con facturación CFDI 4.0 integrada — catálogo, inventario, ventas y finanzas cerrados y probados."
       ]
     },
     "tech": [
@@ -46,23 +100,23 @@
   },
   {
     "company": {
-      "en": "Monteli LLC",
-      "es": "Monteli LLC"
+      "en": "CRM Services LLC (formerly Monteli LLC)",
+      "es": "CRM Services LLC (antes Monteli LLC)"
     },
     "title": {
-      "en": "Software Engineer (Full Stack)",
-      "es": "Ingeniero de Software (Full Stack)"
+      "en": "Full-Stack Software Engineer",
+      "es": "Ingeniero de Software Full Stack"
     },
     "type": {
       "en": "Remote",
       "es": "Remoto"
     },
     "location": {
-      "en": "Mexico",
-      "es": "México"
+      "en": "Illinois, US",
+      "es": "Illinois, EE. UU."
     },
     "start": "2023-01",
-    "end": "",
+    "end": "2026-12",
     "summary": {
       "en": "Cloud-native backend and data platform engineering on Google Cloud, building and operating production-grade services and pipelines with a strong focus on reliability, scalability, and delivery.",
       "es": "Ingeniería backend y de plataforma de datos cloud-native en Google Cloud, construyendo y operando servicios y pipelines en producción con enfoque en confiabilidad, escalabilidad y entrega."
@@ -110,8 +164,8 @@
     "start": "2024-01",
     "end": "2026-01",
     "summary": {
-      "en": "Applied research conducted as part of my M.S. at IPN, in parallel with my full-time role at Monteli LLC. Designed and evaluated regression-based machine learning models using multispectral imagery and geospatial data to estimate soil parameters, aligning model outputs with laboratory benchmarks.",
-      "es": "Investigación aplicada realizada como parte de mi maestría en el IPN, en paralelo a mi puesto de tiempo completo en Monteli LLC. Diseñé y evalué modelos de aprendizaje automático basados en regresión utilizando imágenes multiespectrales y datos geoespaciales para estimar parámetros del suelo, alineando los resultados con mediciones de laboratorio."
+      "en": "Applied research conducted as part of my M.S. at IPN, in parallel with my full-time role at CRM Services LLC (formerly Monteli LLC). Designed and evaluated regression-based machine learning models using multispectral imagery and geospatial data to estimate soil parameters, aligning model outputs with laboratory benchmarks.",
+      "es": "Investigación aplicada realizada como parte de mi maestría en el IPN, en paralelo a mi puesto de tiempo completo en CRM Services LLC (antes Monteli LLC). Diseñé y evalué modelos de aprendizaje automático basados en regresión utilizando imágenes multiespectrales y datos geoespaciales para estimar parámetros del suelo, alineando los resultados con mediciones de laboratorio."
     },
     "highlights": {
       "en": [

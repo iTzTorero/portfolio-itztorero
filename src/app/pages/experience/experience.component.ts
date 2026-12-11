@@ -35,11 +35,11 @@ export class ExperiencePage {
     const es = this.lang() === 'es';
     seo.update({
       title: es
-        ? 'Experiencia — Ingeniería backend y de plataformas de datos'
-        : 'Experience — Backend & Data Platform Engineering',
+        ? 'Experiencia — Líder técnico, backend y cloud'
+        : 'Experience — Tech Lead, Backend & Cloud',
       description: es
-        ? 'Experiencia de Juan Pablo Valenzuela: ingeniería backend y cloud sobre GCP en Monteli LLC e investigación de ML en el IPN (agricultura de precisión).'
-        : 'Work experience of Juan Pablo Valenzuela — backend and cloud engineering on GCP at Monteli LLC, and ML research at IPN in precision agriculture.',
+        ? 'Experiencia de Juan Pablo Valenzuela: líder técnico del ERP Núcleo ASL en ASL Produce, ingeniería full stack en CRM Services LLC, VALC Tech e investigación de ML en el IPN (agricultura de precisión).'
+        : 'Work experience of Juan Pablo Valenzuela — tech lead of the Núcleo ASL ERP at ASL Produce, full-stack engineering at CRM Services LLC, VALC Tech, and ML research at IPN in precision agriculture.',
       path: '/experience',
     });
     this.http.get<ExpItem[]>('assets/experience.json').subscribe({

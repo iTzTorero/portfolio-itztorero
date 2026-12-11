@@ -9,7 +9,7 @@ export type ProjectProduct = {
 
 export type ProjectOwnership =
   | 'client'        // trabajo bajo contrato para un cliente (VALC Tech)
-  | 'employer'      // trabajo como empleado (Monteli LLC)
+  | 'employer'      // trabajo como empleado (ASL Produce, CRM Services LLC)
   | 'product-live'  // producto propio en producción
   | 'product-dev'   // producto propio en desarrollo
   | 'research';     // plataforma de investigación (tesis)

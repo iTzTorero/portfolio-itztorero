@@ -16,14 +16,14 @@
   },
   "home": {
     "hero": {
-      "kicker": "Ingeniero de Software",
-      "headline": "Ingeniero de Software — Backend, Cloud e IA sobre GCP | Construyo y opero SaaS en producción, de punta a punta",
+      "kicker": "Senior Software Engineer",
+      "headline": "Senior Software Engineer — Backend, Cloud e IA | Líder técnico de un ERP propio que procesa 1.27M+ transacciones",
       "viewProjects": "Ver proyectos",
       "downloadCV": "Descargar CV"
     },
     "about": {
       "title": "Sobre mí",
-      "text": "Ingeniero de software con más de 3 años construyendo sistemas cloud sobre GCP y Firebase. Desde VALC Tech, mi práctica independiente, diseño, construyo y opero SaaS en producción de punta a punta: agentes de IA con function calling, cobros con Stripe, facturación CFDI 4.0 y PWAs offline-first, al servicio de negocios reales en México. En mi maestría apliqué machine learning a imágenes geoespaciales y multiespectrales. Abierto a roles remotos de backend, cloud e IA — y a un número selecto de proyectos de clientes."
+      "text": "Ingeniero de software senior con 4 años llevando sistemas a producción de punta a punta. Soy líder técnico de Núcleo ASL, el ERP propio de una empresa agroexportadora: de cero a producción en 5 meses, hoy procesa 1.27M+ transacciones para 4,600+ empleados, con 32 terminales Android en planta y despliegues sin interrupción. Trabajo con agentes de IA para programar bajo reglas de ingeniería estrictas (pruebas, CI, revisión de código) para entregar rápido sin perder calidad. Desde VALC Tech, mi práctica independiente, diseño, construyo y opero SaaS en producción: agentes de IA con function calling, cobros con Stripe, facturación CFDI 4.0 y PWAs offline-first. Mi investigación de posgrado aplicó machine learning a imágenes geoespaciales y multiespectrales. Abierto a roles remotos de backend, cloud e IA."
     },
     "quick": {
       "cta": "Explorar",
@@ -33,7 +33,7 @@
       },
       "experience": {
         "title": "Experiencia",
-        "desc": "Ingeniería backend en producción, sistemas distribuidos y plataformas de datos sobre Google Cloud."
+        "desc": "Líder técnico de un ERP propio en producción, backends cloud en GCP y mi práctica SaaS independiente."
       },
       "contact": {
         "title": "Contacto",
@@ -83,7 +83,7 @@
     "kicker": "Proyecto",
     "badges": {
       "client": "Trabajo para cliente — bajo contrato (VALC Tech)",
-      "employer": "Trabajo como empleado (Monteli LLC)",
+      "employer": "Trabajo como empleado",
       "productLive": "Producto propio — en producción",
       "productDev": "Producto propio — en desarrollo",
       "research": "Plataforma de investigación — tesis de maestría"
@@ -108,7 +108,7 @@
   "experience": {
     "kicker": "Carrera",
     "title": "Experiencia",
-    "subtitle": "Ingeniería backend y de plataformas de datos en producción sobre GCP, más investigación de ML aplicado a datos geoespaciales.",
+    "subtitle": "Líder técnico de un ERP propio en producción, ingeniería full stack y cloud, e investigación de ML aplicado a datos geoespaciales.",
     "more": "Más",
     "less": "Menos",
     "present": "Actual"
