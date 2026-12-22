@@ -13,7 +13,11 @@ export class ThemeService {
     init() {
         if (!isPlatformBrowser(this.platformId)) return;
 
-        const saved = (localStorage.getItem('theme') as Theme | null) ?? 'light';
+        // Storage can be blocked (all cookies off): the site must still start.
+        let saved: Theme = 'light';
+        try {
+            saved = (localStorage.getItem('theme') as Theme | null) ?? 'light';
+        } catch {}
         this.apply(saved);
     }
 
@@ -27,7 +31,9 @@ export class ThemeService {
 
         if (!isPlatformBrowser(this.platformId)) return;
 
-        localStorage.setItem('theme', theme);
+        try {
+            localStorage.setItem('theme', theme);
+        } catch {}
         this.document.documentElement.setAttribute('data-theme', theme);
     }
 }
