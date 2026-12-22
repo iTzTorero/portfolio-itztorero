@@ -6,6 +6,7 @@ import { trigger, transition, style, animate } from '@angular/animations';
 import { ThemeService } from './shared/theme.service';
 import { LangService } from './shared/lang.service';
 import { AnalyticsService } from './shared/analytics.service';
+import { ErrorReportService } from './shared/error-report.service';
 import { TranslocoPipe, TranslocoService } from '@ngneat/transloco';
 
 @Component({
@@ -34,6 +35,7 @@ export class AppComponent {
     private transloco: TranslocoService,
     private router: Router,
     analytics: AnalyticsService,
+    errors: ErrorReportService,
     @Inject(PLATFORM_ID) platformId: object
   ) {
     this.isBrowser = isPlatformBrowser(platformId);
@@ -65,6 +67,7 @@ export class AppComponent {
       }
     }
 
+    errors.init();
     this.theme.init();
     analytics.init();
   }
