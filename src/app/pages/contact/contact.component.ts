@@ -4,6 +4,12 @@ import { FormBuilder, Validators, ReactiveFormsModule } from '@angular/forms';
 import { TranslocoPipe, TranslocoService } from '@ngneat/transloco';
 import { SeoService } from '../../shared/seo.service';
 import { AnalyticsService } from '../../shared/analytics.service';
+import { CONTACT_FORM_SOURCE, ErrorReportService } from '../../shared/error-report.service';
+import { WEB3FORMS_ACCESS_KEY, WEB3FORMS_ENDPOINT } from '../../shared/web3forms';
+
+const CONTACT_EMAIL = 'valenzuelacastrojuanpablo@gmail.com';
+/** Longer mailto: links are cut or ignored by some browsers and mail clients. */
+const MAX_MAILTO_LENGTH = 1800;
 
 type SubmitStatus = 'idle' | 'sending' | 'sent' | 'mailto' | 'error';
 
@@ -14,11 +20,29 @@ type SubmitStatus = 'idle' | 'sending' | 'sent' | 'mailto' | 'error';
   styleUrl: './contact.component.scss',
 })
 export class ContactPage {
-  // Web3Forms access key (public by design — it only routes messages to the
-  // account owner). Empty string falls back to a mailto: link.
-  private readonly WEB3FORMS_ACCESS_KEY = '63616613-8cb8-46e6-97d2-33bee751e2b4';
+  readonly contactEmail = CONTACT_EMAIL;
 
   private analytics = inject(AnalyticsService);
+  private errors = inject(ErrorReportService);
+
+  /**
+   * Shown next to the error message so a failed send still has a way out.
+   * Built from what is in the form right now, so edits after the failure count.
+   */
+  get mailtoHref(): string {
+    const plain = `mailto:${CONTACT_EMAIL}`;
+    try {
+      const { name, email, message } = this.form.value;
+      const full = this.buildMailto(name ?? '', email ?? '', message ?? '');
+      if (full.length <= MAX_MAILTO_LENGTH) return full;
+      // Too long to travel in a link: open the draft and let the visitor paste.
+      const subject = encodeURIComponent(this.transloco.translate('contact.mail.subject', { name: name ?? '' }));
+      return `${plain}?subject=${subject}`;
+    } catch {
+      // encodeURIComponent throws on a lone surrogate (half an emoji).
+      return plain;
+    }
+  }
 
   status = signal<SubmitStatus>('idle');
 
@@ -58,7 +82,7 @@ export class ContactPage {
     const email = this.form.value.email ?? '';
     const message = this.form.value.message ?? '';
 
-    if (this.WEB3FORMS_ACCESS_KEY) {
+    if (WEB3FORMS_ACCESS_KEY) {
       await this.sendViaWeb3Forms(name, email, message);
       return;
     }
@@ -69,12 +93,12 @@ export class ContactPage {
   private async sendViaWeb3Forms(name: string, email: string, message: string) {
     this.status.set('sending');
     try {
-      const res = await fetch('https://api.web3forms.com/submit', {
+      const res = await fetch(WEB3FORMS_ENDPOINT, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
-          access_key: this.WEB3FORMS_ACCESS_KEY,
-          subject: this.transloco.translate('contact.mail.subject').replace('{{name}}', name),
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: this.transloco.translate('contact.mail.subject', { name }),
           from_name: name,
           name,
           email,
@@ -82,31 +106,47 @@ export class ContactPage {
         }),
       });
 
-      if (res.ok) {
+      // Web3Forms answers JSON with `success`; a 200 that says false is a failure too.
+      let accepted = res.ok;
+      // Only the provider's own explanation goes into the report, never an echo of the form.
+      let reason = '';
+      try {
+        const body = JSON.parse(await res.text()) as { success?: unknown; message?: unknown };
+        if (body.success === false) accepted = false;
+        if (typeof body.message === 'string') reason = body.message;
+      } catch {
+        // Body unreadable or not JSON: trust the HTTP status.
+      }
+
+      if (accepted) {
         this.status.set('sent');
         this.analytics.track('contact_submit', { method: 'web3forms' });
         this.form.reset();
       } else {
-        this.status.set('error');
+        this.fail(new Error(`Web3Forms rejected the message (HTTP ${res.status})`), reason);
       }
-    } catch {
-      this.status.set('error');
+    } catch (error) {
+      this.fail(error, '');
     }
   }
 
+  /** The visitor gets a prefilled mailto: and the owner gets an error report. */
+  private fail(error: unknown, response: string) {
+    this.status.set('error');
+    // The visitor's own text stays out of the report: only what failed.
+    void this.errors.report(CONTACT_FORM_SOURCE, error, response);
+  }
+
+  private buildMailto(name: string, email: string, message: string): string {
+    // Transloco fills the {{placeholders}} itself; without params it blanks them.
+    const subject = encodeURIComponent(this.transloco.translate('contact.mail.subject', { name }));
+    const body = encodeURIComponent(this.transloco.translate('contact.mail.body', { name, email, message }));
+
+    return `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+  }
+
   private sendViaMailto(name: string, email: string, message: string) {
-    const subjectTpl = this.transloco.translate('contact.mail.subject');
-    const bodyTpl = this.transloco.translate('contact.mail.body');
-
-    const subject = encodeURIComponent(subjectTpl.replace('{{name}}', name));
-    const body = encodeURIComponent(
-      bodyTpl
-        .replace('{{name}}', name)
-        .replace('{{email}}', email)
-        .replace('{{message}}', message)
-    );
-
-    window.location.href = `mailto:valenzuelacastrojuanpablo@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = this.buildMailto(name, email, message);
 
     this.analytics.track('contact_click', { channel: 'mailto' });
     this.status.set('mailto');

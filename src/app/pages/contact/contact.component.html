@@ -72,6 +72,7 @@
         </p>
         <p class="error" *ngIf="status() === 'error'">
           {{ "contact.error" | transloco }}
+          <a [href]="mailtoHref">{{ contactEmail }}</a>
         </p>
       </form>
     </section>
