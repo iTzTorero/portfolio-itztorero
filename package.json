@@ -1,6 +1,6 @@
 {
   "name": "portfolio-itztorero",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "scripts": {
     "ng": "ng",
     "gen:prerender": "node scripts/gen-prerender.mjs",
